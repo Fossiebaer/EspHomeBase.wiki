@@ -1,19 +1,21 @@
 To use EspHomeBase, you need to declare a pointer for EspHomeBase instance:
 
-```cpp
+```c
 EspHomeBase *_server;
 ```
 
 In your setup function, get the instance of the EspHomeBase class. Then you should wait for EspHomeBase to load and parse the configfile. Eventually set the desired operating mode for the library.
 
-`_server = EspHomeBase::getInstance();`<br>
-`// wait till EspHomeBase is ready and set up`<br>
-`while (!EspHomeBase::ready) `<br>
-`{`<br>
-`delay(5);`<br>
-`}`<br>    
-`// set connection mode of EspHomeBase.`<br>
-`_server->changeMode(MODE_HTTP);` <br>
+```c
+_server = EspHomeBase::getInstance();
+// wait till EspHomeBase is ready and set up
+while (!EspHomeBase::ready) 
+{
+    delay(5);
+}   
+// set connection mode of EspHomeBase.
+_server->changeMode(MODE_HTTP);
+```
 
 The available operating modes are:
  - `MODE_MQTT` Device connects to a MQTT-Broker for communicating with a SmartHome server like openHAB or FHEM.
