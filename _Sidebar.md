@@ -6,3 +6,5 @@
 [Prerequisites](Prerequisites)
 
 [Basic setup](Basic-setup)
+
+[Configuration](configuration)
