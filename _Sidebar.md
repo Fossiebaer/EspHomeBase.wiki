@@ -3,4 +3,4 @@
 
 [Prerequisites](Prerequisites)
 
-[Basic setup](Basic setup)
+[Basic setup](Basic-setup)
