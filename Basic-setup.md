@@ -1,6 +1,8 @@
 To use EspHomeBase, you need to declare a pointer for EspHomeBase instance:
 
-`EspHomeBase *_server;`
+```cpp
+EspHomeBase *_server;
+```
 
 In your setup function, get the instance of the EspHomeBase class. Then you should wait for EspHomeBase to load and parse the configfile. Eventually set the desired operating mode for the library.
 
